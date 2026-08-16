@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Aplikasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Tombol Musik -->
+    <div class="music-control" id="musicControl">
+        <button id="musicToggle" class="music-btn">
+            <span id="musicIcon">🔊</span>
+            <span id="musicText">Putar Musik</span>
+        </button>
+    </div>
+
+    <div class="container">
+        <!-- Header / Judul -->
+        <div class="header">
+            <h1>🚀 Coba mainin dulu aja , gratis ko</h1>
+            <p class="subtitle">Klik untuk membuka aplikasi</p>
+        </div>
+
+        <!-- Grid Menu -->
+        <div class="menu-grid" id="menuGrid">
+            <!-- Menu akan di generate oleh JavaScript -->
+        </div>
+
+        <!-- Footer Copyright -->
+        <div class="footer">
+            <p>&copy; By : Deni Mulyawan</p>
+        </div>
+    </div>
+
+    <!-- Audio Player (hidden) -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music/background.mp3" type="audio/mpeg">
+        <!-- Fallback jika file tidak ditemukan -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
